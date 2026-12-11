@@ -1,0 +1,10 @@
+# Compiled files
+*.exe
+*.o
+main
+
+# IDE files
+.vscode/
+
+# System files
+.DS_Store
